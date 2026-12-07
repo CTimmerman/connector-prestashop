@@ -4,4 +4,4 @@ unidecode
 bs4
 # tests dependencies
 freezegun
-vcrpy==1.10.5
+vcrpy==8.2.1
